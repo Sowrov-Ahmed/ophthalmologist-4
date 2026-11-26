@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | Dr. Arif Mahmud, Ophthalmologist</title>
+  <meta name="description" content="Call, WhatsApp or message the Drishti Eye & Vision Centre care team for appointments, reports and surgery estimates.">
+  <meta name="theme-color" content="#3A5CE0">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%233A5CE0' stroke-width='2' stroke-linecap='round'%3E%3Cpath d='M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12Z'/%3E%3Ccircle cx='12' cy='12' r='3'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="assets/js/tailwind-config.js"></script>
+  <script src="assets/js/images.js"></script>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/shared.js" defer></script>
+</head>
+<!-- data-page values: home about services service-details chambers blog blog-details contact faqs appointment sign-in testimonials 404 terms privacy -->
+<body data-page="contact">
+  <div id="app-header"></div>
+
+  <main id="main">
+    <section data-ui="page-hero" data-banner="banner-alt">
+      <div data-ui="container">
+        <div class="max-w-2xl lg:max-w-[52%]">
+          <span data-ui="eyebrow" data-reveal>Contact</span>
+          <h1 data-ui="h1" data-reveal class="mt-5">Talk to our <span data-ui="accent">care team</span></h1>
+          <p data-ui="lead" data-reveal data-delay="100" class="mt-5">Questions about appointments, surgery costs or your reports? Call, message us on WhatsApp or write below. We reply within one working day.</p>
+        </div>
+      </div>
+    </section>
+
+    <section data-ui="section section-white" class="py-16 lg:py-24">
+      <div data-ui="container">
+        <div class="mb-10 max-w-2xl">
+          <span data-ui="eyebrow" data-reveal>Reach us</span>
+          <h2 data-ui="h2" data-reveal class="mt-4">Choose the <span data-ui="accent">easiest</span> way</h2>
+          <p data-ui="lead" data-reveal class="mt-3">Phone and WhatsApp are fastest. The form is best for reports and detailed questions.</p>
+        </div>
+        <div class="grid gap-10 lg:grid-cols-12">
+          <div class="min-w-0 space-y-4 lg:col-span-5">
+            <div id="contact-keys" class="space-y-4"></div>
+            <div data-reveal="up" class="rounded-2xl border-l-8 border-rose-600 bg-rose-50 p-5 text-rose-900 shadow-slab" role="note">
+              <p class="flex items-center gap-2 font-heading text-lg font-bold text-rose-900"><span data-icon="pulse" class="h-5 w-5"></span>Eye emergency</p>
+              <p id="emergency-text" class="mt-2 text-[15px] leading-relaxed text-rose-900"></p>
+            </div>
+            <div id="social-keys" data-reveal="up" class="flex flex-wrap gap-3"></div>
+          </div>
+          <div class="min-w-0 lg:col-span-7">
+            <div data-ui="slab" data-reveal="right" class="p-6 sm:p-8">
+              <div id="form-wrap">
+                <h3 class="font-heading text-2xl font-bold text-ink">Send us a message</h3>
+                <form id="contact-form" novalidate class="mt-6 grid gap-5 sm:grid-cols-2">
+                  <div>
+                    <label for="c-name" data-ui="label">Full name</label>
+                    <input id="c-name" name="name" type="text" autocomplete="name" data-ui="input" class="mt-2 w-full" aria-describedby="c-name-err">
+                    <p id="c-name-err" class="mt-1 hidden text-sm font-semibold text-rose-800" role="alert"></p>
+                  </div>
+                  <div>
+                    <label for="c-phone" data-ui="label">Mobile number</label>
+                    <input id="c-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="01XXXXXXXXX" data-ui="input" class="mt-2 w-full" aria-describedby="c-phone-err">
+                    <p id="c-phone-err" class="mt-1 hidden text-sm font-semibold text-rose-800" role="alert"></p>
+                  </div>
+                  <div class="sm:col-span-2">
+                    <label for="c-email" data-ui="label">Email</label>
+                    <input id="c-email" name="email" type="email" autocomplete="email" data-ui="input" class="mt-2 w-full" aria-describedby="c-email-err">
+                    <p id="c-email-err" class="mt-1 hidden text-sm font-semibold text-rose-800" role="alert"></p>
+                  </div>
+                  <div>
+                    <label for="c-subject" data-ui="label">Subject</label>
+                    <select id="c-subject" name="subject" data-ui="input" class="mt-2 w-full" aria-describedby="c-subject-err">
+                      <option value="">Select a subject</option>
+                      <option>General enquiry</option>
+                      <option>Appointment help</option>
+                      <option>Surgery cost estimate</option>
+                      <option>Reports &amp; records</option>
+                      <option>Feedback</option>
+                    </select>
+                    <p id="c-subject-err" class="mt-1 hidden text-sm font-semibold text-rose-800" role="alert"></p>
+                  </div>
+                  <div>
+                    <label for="c-chamber" data-ui="label">Preferred chamber</label>
+                    <select id="c-chamber" name="chamber" data-ui="input" class="mt-2 w-full"></select>
+                  </div>
+                  <div class="sm:col-span-2">
+                    <div class="flex items-end justify-between gap-3">
+                      <label for="c-message" data-ui="label">Message</label>
+                      <span id="c-count" class="text-xs font-semibold" aria-live="polite">0 / 500</span>
+                    </div>
+                    <textarea id="c-message" name="message" rows="5" maxlength="500" data-ui="input" class="mt-2 w-full" aria-describedby="c-message-err"></textarea>
+                    <p id="c-message-err" class="mt-1 hidden text-sm font-semibold text-rose-800" role="alert"></p>
+                  </div>
+                  <div class="sm:col-span-2">
+                    <label class="flex min-h-[44px] cursor-pointer items-start gap-3 text-sm">
+                      <input id="c-consent" name="consent" type="checkbox" class="mt-1 h-5 w-5 shrink-0 rounded accent-brand-600 focus-visible:outline focus-visible:outline-4 focus-visible:outline-brand-600" aria-describedby="c-consent-err">
+                      <span>I agree that the Drishti care team may contact me about this enquiry.</span>
+                    </label>
+                    <p id="c-consent-err" class="mt-1 hidden text-sm font-semibold text-rose-800" role="alert"></p>
+                  </div>
+                  <div class="sm:col-span-2">
+                    <button type="submit" data-ui="btn" class="w-full sm:w-auto">Send message</button>
+                  </div>
+                </form>
+              </div>
+              <div id="thanks" class="hidden py-8 text-center" role="status" tabindex="-1">
+                <span data-ui="icon-box" class="mx-auto !h-16 !w-16 motion-safe:animate-pulse-ring"><span data-icon="check" class="h-8 w-8"></span></span>
+                <h3 class="mt-6 font-heading text-2xl font-bold text-ink">Thank you, <span id="thanks-name"></span></h3>
+                <p class="mx-auto mt-3 max-w-md leading-relaxed">Your message has reached our care team. We will call or write to you within one working day.</p>
+                <div class="mt-6 flex flex-wrap justify-center gap-3">
+                  <a href="appointment.html" data-ui="btn">Book Appointment</a>
+                  <button type="button" id="again" data-ui="btn-outline">Send another message</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section data-ui="section section-ink" class="py-16 lg:py-24">
+      <div data-ui="container">
+        <div class="mb-10 flex flex-wrap items-end justify-between gap-4">
+          <div class="max-w-2xl">
+            <span data-ui="eyebrow" data-reveal>Visit us</span>
+            <h2 data-ui="h2" data-reveal class="mt-4">Three chambers, <span data-ui="accent">one standard</span></h2>
+            <p data-ui="lead" data-reveal class="mt-3">Find the map, address and days for each chamber.</p>
+          </div>
+          <a href="chambers.html" data-ui="btn-light" data-reveal>All chambers</a>
+        </div>
+        <div class="grid items-start gap-8 lg:grid-cols-12">
+          <div id="visit-tabs" role="tablist" aria-label="Choose a chamber" class="grid gap-4 lg:col-span-4"></div>
+          <div data-ui="slab" data-reveal="right" class="p-3 lg:col-span-8">
+            <div id="visit-map" role="tabpanel" aria-live="polite" class="overflow-hidden rounded-xl"></div>
+            <div id="visit-info" class="flex flex-col gap-5 p-4 pt-5 sm:p-5"></div>
+          </div>
+        </div>
+        <div data-ui="slab" data-card3d="5" data-reveal="up" class="mt-10 grid items-center gap-0 overflow-hidden p-3 md:grid-cols-2">
+          <div data-img="about-clinic" data-alt="Dr. Arif Mahmud reviewing a patient’s reports" class="aspect-[16/10] w-full rounded-xl"></div>
+          <div class="p-5 sm:p-8">
+            <h3 data-ui="h3" class="text-2xl">Walk-ins welcome. Bring your reports.</h3>
+            <p class="mt-3 leading-relaxed">Prefer to come in? Reception will find you the next free slot, and earlier scans and prescriptions help Dr. Arif plan your care from the first minute.</p>
+            <a href="appointment.html" data-ui="btn-light" class="mt-6">Book Appointment <span data-icon="arrow-right" class="h-4 w-4"></span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="app-footer"></div>
+  <script src="assets/js/pages/contact.js" defer></script>
+</body>
+</html>

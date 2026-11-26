@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About Dr. Arif Mahmud | Dr. Arif Mahmud, Ophthalmologist</title>
+  <meta name="description" content="Meet Dr. Arif Mahmud, a vitreoretinal and cataract surgeon with 14 years of experience across Dhaka, Chattogram and Sylhet.">
+  <meta name="theme-color" content="#3A5CE0">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%233A5CE0' stroke-width='2' stroke-linecap='round'%3E%3Cpath d='M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12Z'/%3E%3Ccircle cx='12' cy='12' r='3'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="assets/js/tailwind-config.js"></script>
+  <script src="assets/js/images.js"></script>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/shared.js" defer></script>
+</head>
+<body data-page="about">
+  <div id="app-header"></div>
+
+  <main id="main">
+    <!-- Hero -->
+    <section data-ui="page-hero" data-banner="banner-alt">
+      <div data-ui="container">
+        <div class="max-w-2xl lg:max-w-[52%]">
+          <span data-ui="eyebrow" data-reveal>About the doctor</span>
+          <h1 data-ui="h1" data-reveal class="mt-5">Meet <span data-ui="accent">Dr. Arif Mahmud</span></h1>
+          <p data-ui="lead" data-reveal class="mt-5" id="about-lead">A vitreoretinal and cataract surgeon who combines precise technology with calm, plain-spoken advice.</p>
+          <div data-reveal class="mt-8 flex flex-wrap gap-4">
+            <a href="appointment.html" data-ui="btn-light">Book Appointment <span data-icon="arrow-right" class="h-4 w-4"></span></a>
+            <a href="services.html" data-ui="btn-outline">Our Services</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Profile -->
+    <section data-ui="section section-white" aria-labelledby="profile-h" class="py-20 sm:py-24">
+      <div data-ui="container">
+        <div class="grid items-center gap-16 lg:grid-cols-12 lg:gap-12">
+          <div class="lg:col-span-5" data-reveal="left">
+            <div class="relative mx-auto max-w-md pb-10">
+              <div data-tilt="8" data-base="rotateY(-10deg) rotateX(3deg)" class="relative aspect-[4/5] w-full">
+                <div data-z="-40" class="absolute inset-0 translate-x-4 translate-y-4"><div class="h-full w-full rounded-3xl bg-brand-700 bg-iso-dark shadow-slab-dark"></div></div>
+                <div data-z="10" class="absolute inset-0"><div data-img="doctor-cutout" data-fit="contain" data-eager data-alt="Dr. Arif Mahmud, consultant ophthalmologist" class="aspect-[4/5] w-full"></div></div>
+                <div data-z="70" class="absolute -bottom-8 left-4 right-4 sm:left-8 sm:right-8">
+                  <div class="rounded-2xl bg-ink px-5 py-4 text-white shadow-slab-dark">
+                    <p class="font-heading text-lg font-bold">Dr. Arif Mahmud</p>
+                    <p class="text-sm text-slate-200">MBBS, FCPS · BMDC <span id="bmdc"></span></p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="lg:col-span-7">
+            <span data-ui="eyebrow" data-reveal>Profile</span>
+            <h2 id="profile-h" data-ui="h2" data-reveal class="mt-4">Precise surgery, <span data-ui="accent">plain</span> conversation</h2>
+            <div id="bio" data-reveal class="mt-5 space-y-4 text-[17px] leading-relaxed"></div>
+            <div id="philosophy" class="mt-8 grid gap-4 sm:grid-cols-3"></div>
+            <div class="mt-10 grid items-center gap-8 sm:grid-cols-[13rem_1fr]">
+              <div id="cube" class="mx-auto grid h-52 w-52 place-items-center" data-reveal="zoom"></div>
+              <div id="stats" class="grid grid-cols-2 gap-4"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Journey -->
+    <section data-ui="section section-ink" aria-labelledby="journey-h" class="py-20 sm:py-24">
+      <div data-ui="container">
+        <div class="max-w-2xl">
+          <span data-ui="eyebrow" data-reveal>Journey</span>
+          <h2 id="journey-h" data-ui="h2" data-reveal class="mt-4">Fourteen years, <span data-ui="accent">one step</span> at a time</h2>
+          <p data-ui="lead" data-reveal class="mt-4">From medical college to three chambers across the country.</p>
+        </div>
+        <div id="stairs" class="relative mt-12 lg:pb-16">
+          <div aria-hidden="true" class="absolute -top-2 left-0 z-0 hidden h-1 w-full origin-left rotate-[7.2deg] scale-x-0 rounded bg-sky transition-transform duration-[1600ms] ease-out lg:block" id="stair-line"></div>
+          <ol id="stair-list" class="relative z-10 grid gap-5 lg:grid-cols-5 lg:items-start lg:gap-4"></ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- Approach -->
+    <section data-ui="section section-mist" aria-labelledby="approach-h" class="overflow-hidden py-20 sm:py-24">
+      <div data-ui="container">
+        <div class="grid items-end gap-6 lg:grid-cols-12">
+          <div class="lg:col-span-7">
+            <span data-ui="eyebrow" data-reveal>Approach</span>
+            <h2 id="approach-h" data-ui="h2" data-reveal class="mt-4">How every <span data-ui="accent">patient</span> is cared for</h2>
+          </div>
+          <p data-ui="lead" data-reveal class="lg:col-span-5">Three habits shape every visit, from the first scan to the last follow-up call.</p>
+        </div>
+        <div class="relative mt-16">
+          <div aria-hidden="true" class="absolute left-[16.6%] right-[16.6%] top-8 hidden border-t-4 border-dashed border-brand-300 lg:block"></div>
+          <span id="approach-dot" aria-hidden="true" class="absolute top-[26px] hidden h-4 w-4 rounded-full bg-brand-600 shadow-key-sm lg:block" style="left:16.6%"></span>
+          <ol id="approach" class="relative grid gap-12 lg:grid-cols-3 lg:gap-8"></ol>
+        </div>
+        <div data-reveal="up" class="mt-16 grid items-center gap-6 rounded-2xl bg-ink p-6 text-slate-200 shadow-slab-dark sm:p-8 lg:grid-cols-[1fr_auto]">
+          <p class="font-heading text-lg font-bold text-white sm:text-xl">The promise behind all three: you leave knowing what was found, what it means and what happens next.</p>
+          <a href="appointment.html" data-ui="btn-light">Book Appointment <span data-icon="arrow-right" class="h-4 w-4"></span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technology & recognition -->
+    <section data-ui="section section-white" aria-labelledby="tech-h" class="py-20 sm:py-24">
+      <div data-ui="container">
+        <div class="grid items-center gap-16 lg:grid-cols-12 lg:gap-12">
+          <div class="lg:col-span-5" data-reveal="left">
+            <div class="relative mx-auto max-w-md pb-8 pr-6">
+              <div data-tilt="9" data-base="rotateY(12deg) rotateX(4deg)" class="relative aspect-[4/5] w-full">
+                <div data-z="-60" class="absolute inset-0 translate-x-6 translate-y-6 rounded-2xl bg-brand-800"></div>
+                <div data-z="-30" class="absolute inset-0 translate-x-3 translate-y-3 rounded-2xl bg-brand-600"></div>
+                <div data-img="doctor-tablet" data-alt="Dr. Arif Mahmud reviewing scan results on a tablet" class="absolute inset-0 rounded-2xl border-4 border-white shadow-slab"></div>
+              </div>
+            </div>
+          </div>
+          <div class="lg:col-span-7">
+            <span data-ui="eyebrow" data-reveal>Technology &amp; recognition</span>
+            <h2 id="tech-h" data-ui="h2" data-reveal class="mt-4">Modern <span data-ui="accent">equipment</span>, trusted standing</h2>
+            <ul id="tech" class="mt-7 grid gap-4 sm:grid-cols-2"></ul>
+          </div>
+        </div>
+        <div class="mt-14 grid gap-8 lg:grid-cols-12">
+          <div class="lg:col-span-5" data-reveal="up">
+            <h3 data-ui="h3">Memberships</h3>
+            <ul id="members" class="mt-4 flex flex-wrap gap-3"></ul>
+          </div>
+          <div class="lg:col-span-7" data-reveal="up" data-delay="100">
+            <h3 data-ui="h3">Awards</h3>
+            <ul id="awards" class="mt-4 grid gap-4 sm:grid-cols-2"></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section data-ui="section section-blue" aria-labelledby="cta-h" class="py-16 sm:py-20">
+      <div data-ui="container">
+        <div class="flex flex-col items-start justify-between gap-8 lg:flex-row lg:items-center">
+          <div class="max-w-2xl">
+            <h2 id="cta-h" data-ui="h2" data-reveal>Your sight deserves a specialist</h2>
+            <p data-ui="lead" data-reveal class="mt-3">Book a visit at the chamber nearest to you and leave with a clear plan.</p>
+          </div>
+          <div data-reveal="zoom" class="flex flex-wrap gap-4">
+            <a href="appointment.html" data-ui="btn-light">Book Appointment <span data-icon="arrow-right" class="h-4 w-4"></span></a>
+            <a id="cta-call" href="contact.html" data-ui="btn-outline"><span data-icon="phone" class="h-4 w-4"></span> Call us</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="app-footer"></div>
+
+  <script src="assets/js/pages/about.js" defer></script>
+</body>
+</html>

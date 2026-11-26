@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sign in | Dr. Arif Mahmud, Ophthalmologist</title>
+  <meta name="description" content="Sign in or create your Drishti patient portal account to manage appointments, reports and prescriptions.">
+  <meta name="theme-color" content="#3A5CE0">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%233A5CE0' stroke-width='2' stroke-linecap='round'%3E%3Cpath d='M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12Z'/%3E%3Ccircle cx='12' cy='12' r='3'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="assets/js/tailwind-config.js"></script>
+  <script src="assets/js/images.js"></script>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/shared.js" defer></script>
+</head>
+<!-- data-page values: home about services service-details chambers blog blog-details contact faqs appointment sign-in testimonials 404 terms privacy -->
+<body data-page="sign-in">
+  <div id="app-header"></div>
+
+  <main id="main">
+    <section data-ui="section section-ink" class="flex min-h-[calc(100vh-82px)] items-center py-12 lg:py-16">
+      <div data-ui="container" class="w-full">
+        <div class="grid items-center gap-12 lg:grid-cols-2">
+          <div>
+            <span data-ui="eyebrow" data-reveal>Patient portal</span>
+            <h1 data-ui="h1" data-reveal class="mt-5">Your eye care, <span data-ui="accent">organised</span></h1>
+            <p data-ui="lead" data-reveal data-delay="100" class="mt-4 max-w-xl">One secure place for everything between your visits to Dr. Arif Mahmud.</p>
+            <ul class="mt-8 space-y-4">
+              <li data-reveal="left" class="flex items-center gap-4"><span data-ui="icon-box" class="shrink-0"><span data-icon="calendar" class="h-5 w-5"></span></span><span><strong class="font-heading">Appointments</strong><span class="block text-[15px] opacity-80">See upcoming visits and change a slot in a tap.</span></span></li>
+              <li data-reveal="left" data-delay="100" class="flex items-center gap-4"><span data-ui="icon-box" class="shrink-0"><span data-icon="file" class="h-5 w-5"></span></span><span><strong class="font-heading">Reports &amp; prescriptions</strong><span class="block text-[15px] opacity-80">Keep scans, reports and prescriptions together.</span></span></li>
+              <li data-reveal="left" data-delay="200" class="flex items-center gap-4"><span data-ui="icon-box" class="shrink-0"><span data-icon="pulse" class="h-5 w-5"></span></span><span><strong class="font-heading">Faster rebooking</strong><span class="block text-[15px] opacity-80">Your details are saved, so follow-ups take seconds.</span></span></li>
+            </ul>
+            <div class="relative mt-10 hidden max-w-md lg:block" data-reveal="zoom">
+              <div data-tilt="10" data-base="rotateY(-12deg) rotateX(4deg)" class="relative aspect-[4/3] w-full">
+                <div data-z="-30" class="absolute inset-0 rounded-3xl bg-brand-700 shadow-slab-dark"></div>
+                <div data-z="30" class="absolute inset-x-10 bottom-0 top-3"><div data-img="doctor-cutout" data-fit="contain" data-eager data-alt="Dr. Arif Mahmud, Consultant Ophthalmologist" class="h-full w-full"></div></div>
+                <div data-z="90" class="absolute -right-2 top-2"><div id="si-eye"></div></div>
+              </div>
+            </div>
+          </div>
+
+          <div data-reveal="right" class="mx-auto w-full max-w-lg">
+            <div data-ui="slab" class="p-6 sm:p-8">
+              <div id="tabs-wrap">
+                <div role="tablist" aria-label="Account" class="grid grid-cols-2 gap-3">
+                  <button type="button" role="tab" id="tab-signin" aria-controls="view-signin" data-view="signin" class="min-h-[44px] rounded-xl px-4 py-2 font-heading text-sm font-bold text-white">Sign in</button>
+                  <button type="button" role="tab" id="tab-signup" aria-controls="view-signup" data-view="signup" class="min-h-[44px] rounded-xl px-4 py-2 font-heading text-sm font-bold text-white">Sign up</button>
+                </div>
+              </div>
+
+              <!-- Sign in -->
+              <div id="view-signin" role="tabpanel" aria-labelledby="tab-signin" class="mt-6">
+                <h2 class="font-heading text-2xl font-bold">Welcome back</h2>
+                <form id="form-signin" novalidate class="mt-5 space-y-5">
+                  <div>
+                    <label for="si-id" data-ui="label">Email or mobile number</label>
+                    <input id="si-id" type="text" autocomplete="username" data-ui="input" class="mt-2 w-full" aria-describedby="si-id-err">
+                    <p id="si-id-err" class="err mt-1 hidden text-sm font-semibold text-rose-300" role="alert"></p>
+                  </div>
+                  <div>
+                    <label for="si-pw" data-ui="label">Password</label>
+                    <div class="relative mt-2">
+                      <input id="si-pw" type="password" autocomplete="current-password" data-ui="input" class="w-full pr-20" aria-describedby="si-pw-err">
+                      <button type="button" data-toggle="si-pw" aria-controls="si-pw" aria-pressed="false" class="absolute right-2 top-1/2 min-h-[44px] -translate-y-1/2 rounded-md px-2 text-sm font-bold text-brand-200 underline-offset-4 hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-white">Show</button>
+                    </div>
+                    <p id="si-pw-err" class="err mt-1 hidden text-sm font-semibold text-rose-300" role="alert"></p>
+                  </div>
+                  <div class="flex flex-wrap items-center justify-between gap-3">
+                    <label class="flex min-h-[44px] cursor-pointer items-center gap-3 text-sm"><input type="checkbox" id="si-remember" class="h-5 w-5 rounded accent-brand-600"><span>Remember me</span></label>
+                    <a href="#forgot" data-go="forgot" class="inline-flex min-h-[44px] items-center text-sm font-bold text-brand-200 underline underline-offset-4">Forgot password?</a>
+                  </div>
+                  <button type="submit" data-ui="btn-light" class="w-full">Sign in</button>
+                </form>
+              </div>
+
+              <!-- Sign up -->
+              <div id="view-signup" role="tabpanel" aria-labelledby="tab-signup" class="mt-6 hidden">
+                <h2 class="font-heading text-2xl font-bold">Create your account</h2>
+                <form id="form-signup" novalidate class="mt-5 space-y-5">
+                  <div>
+                    <label for="su-name" data-ui="label">Full name</label>
+                    <input id="su-name" type="text" autocomplete="name" data-ui="input" class="mt-2 w-full" aria-describedby="su-name-err">
+                    <p id="su-name-err" class="err mt-1 hidden text-sm font-semibold text-rose-300" role="alert"></p>
+                  </div>
+                  <div class="grid gap-5 sm:grid-cols-2">
+                    <div>
+                      <label for="su-phone" data-ui="label">Mobile number</label>
+                      <input id="su-phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="01XXXXXXXXX" data-ui="input" class="mt-2 w-full" aria-describedby="su-phone-err">
+                      <p id="su-phone-err" class="err mt-1 hidden text-sm font-semibold text-rose-300" role="alert"></p>
+                    </div>
+                    <div>
+                      <label for="su-email" data-ui="label">Email</label>
+                      <input id="su-email" type="email" autocomplete="email" data-ui="input" class="mt-2 w-full" aria-describedby="su-email-err">
+                      <p id="su-email-err" class="err mt-1 hidden text-sm font-semibold text-rose-300" role="alert"></p>
+                    </div>
+                  </div>
+                  <div>
+                    <label for="su-pw" data-ui="label">Password</label>
+                    <div class="relative mt-2">
+                      <input id="su-pw" type="password" autocomplete="new-password" data-ui="input" class="w-full pr-20" aria-describedby="su-pw-hint su-pw-err">
+                      <button type="button" data-toggle="su-pw" aria-controls="su-pw" aria-pressed="false" class="absolute right-2 top-1/2 min-h-[44px] -translate-y-1/2 rounded-md px-2 text-sm font-bold text-brand-200 underline-offset-4 hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-white">Show</button>
+                    </div>
+                    <div class="mt-3 flex items-center gap-2" aria-hidden="true">
+                      <span class="seg h-2.5 flex-1 rounded bg-slate-600 transition-colors duration-300"></span>
+                      <span class="seg h-2.5 flex-1 rounded bg-slate-600 transition-colors duration-300"></span>
+                      <span class="seg h-2.5 flex-1 rounded bg-slate-600 transition-colors duration-300"></span>
+                      <span class="seg h-2.5 flex-1 rounded bg-slate-600 transition-colors duration-300"></span>
+                    </div>
+                    <p id="su-pw-hint" class="mt-2 text-sm" aria-live="polite">Strength: <strong id="su-strength" class="font-heading">Enter a password</strong> · 8+ characters, mixed case, a number and a symbol.</p>
+                    <p id="su-pw-err" class="err mt-1 hidden text-sm font-semibold text-rose-300" role="alert"></p>
+                  </div>
+                  <div>
+                    <label for="su-pw2" data-ui="label">Confirm password</label>
+                    <input id="su-pw2" type="password" autocomplete="new-password" data-ui="input" class="mt-2 w-full" aria-describedby="su-pw2-err">
+                    <p id="su-pw2-err" class="err mt-1 hidden text-sm font-semibold text-rose-300" role="alert"></p>
+                  </div>
+                  <div>
+                    <label class="flex min-h-[44px] cursor-pointer items-start gap-3 text-sm"><input type="checkbox" id="su-terms" class="mt-1 h-5 w-5 shrink-0 rounded accent-brand-600" aria-describedby="su-terms-err"><span>I agree to the <a href="terms.html" class="font-bold text-brand-200 underline underline-offset-4">Terms &amp; Conditions</a> and <a href="privacy.html" class="font-bold text-brand-200 underline underline-offset-4">Privacy Policy</a>.</span></label>
+                    <p id="su-terms-err" class="err mt-1 hidden text-sm font-semibold text-rose-300" role="alert"></p>
+                  </div>
+                  <button type="submit" data-ui="btn-light" class="w-full">Create account</button>
+                </form>
+              </div>
+
+              <!-- Forgot -->
+              <div id="view-forgot" role="region" aria-labelledby="forgot-title" class="mt-2 hidden">
+                <a href="#signin" data-go="signin" class="inline-flex min-h-[44px] items-center gap-2 text-sm font-bold text-brand-200 underline underline-offset-4"><span data-icon="arrow-left" class="h-4 w-4"></span>Back to sign in</a>
+                <h2 id="forgot-title" class="mt-2 font-heading text-2xl font-bold">Reset your password</h2>
+                <p class="mt-2 text-[15px] opacity-80">Enter your email or mobile number and we will send a reset link.</p>
+                <form id="form-forgot" novalidate class="mt-5 space-y-5">
+                  <div>
+                    <label for="fp-id" data-ui="label">Email or mobile number</label>
+                    <input id="fp-id" type="text" autocomplete="username" data-ui="input" class="mt-2 w-full" aria-describedby="fp-id-err">
+                    <p id="fp-id-err" class="err mt-1 hidden text-sm font-semibold text-rose-300" role="alert"></p>
+                  </div>
+                  <button type="submit" data-ui="btn-light" class="w-full">Send reset link</button>
+                </form>
+              </div>
+
+              <!-- Result -->
+              <div id="view-done" class="hidden py-6 text-center" role="status" tabindex="-1">
+                <span id="done-icon" data-ui="icon-box" class="mx-auto !h-16 !w-16"><span data-icon="check" class="h-8 w-8"></span></span>
+                <h2 id="done-title" class="mt-5 font-heading text-2xl font-bold"></h2>
+                <p id="done-text" class="mx-auto mt-3 max-w-sm leading-relaxed opacity-80"></p>
+                <a id="done-cta" href="appointment.html" data-ui="btn-light" class="mt-6">Continue to booking</a>
+                <a id="done-back" href="#signin" data-go="signin" data-ui="btn-light" class="mt-6 hidden">Back to sign in</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="app-footer"></div>
+  <script src="assets/js/pages/sign-in.js" defer></script>
+</body>
+</html>

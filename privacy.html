@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy | Dr. Arif Mahmud, Ophthalmologist</title>
+  <meta name="description" content="How Drishti Eye &amp; Vision Centre collects, uses and protects your personal and health information.">
+  <meta name="theme-color" content="#3A5CE0">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%233A5CE0' stroke-width='2' stroke-linecap='round'%3E%3Cpath d='M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12Z'/%3E%3Ccircle cx='12' cy='12' r='3'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="assets/js/tailwind-config.js"></script>
+  <script src="assets/js/images.js"></script>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/shared.js" defer></script>
+</head>
+<body data-page="privacy">
+  <div id="app-header"></div>
+
+  <main id="main">
+    <section data-ui="page-hero" data-banner="banner-alt">
+      <div data-ui="container">
+        <div class="max-w-2xl lg:max-w-[52%]">
+          <span data-ui="eyebrow" data-reveal>Legal</span>
+          <h1 data-ui="h1" data-reveal class="mt-5">Privacy <span data-ui="accent">Policy</span></h1>
+          <p data-ui="lead" data-reveal class="mt-5">How we collect, use and protect your personal and health information.</p>
+          <p class="mt-5 inline-flex items-center gap-2 rounded-md bg-ink-800 px-3 py-2 text-sm font-semibold text-white" data-reveal><span data-icon="clock" class="h-4 w-4"></span>Last updated: 1 November 2026</p>
+        </div>
+      </div>
+    </section>
+
+    <section data-ui="section section-mist">
+      <div data-ui="container">
+        <div class="grid gap-10 lg:grid-cols-12">
+          <div class="lg:col-span-3">
+            <div class="lg:sticky lg:top-28">
+              <label for="legal-select" class="mb-2 block font-heading text-sm font-bold lg:hidden">Jump to section</label>
+              <select id="legal-select" data-ui="input" class="w-full lg:hidden"></select>
+              <nav id="legal-nav" aria-label="Sections" class="hidden lg:block"></nav>
+            </div>
+          </div>
+          <div class="min-w-0 space-y-8 lg:col-span-9">
+            <div id="legal-glance"></div>
+            <article id="legal-sheet" data-ui="slab" class="space-y-10 bg-white p-6 sm:p-10"></article>
+            <div id="legal-end"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="app-footer"></div>
+  <script src="assets/js/pages/legal.js" defer></script>
+</body>
+</html>

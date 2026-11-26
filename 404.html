@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Page Not Found | Dr. Arif Mahmud, Ophthalmologist</title>
+  <meta name="description" content="The page you are looking for is out of sight. Return to the home page or book an appointment with Dr. Arif Mahmud.">
+  <meta name="theme-color" content="#3A5CE0">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%233A5CE0' stroke-width='2' stroke-linecap='round'%3E%3Cpath d='M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12Z'/%3E%3Ccircle cx='12' cy='12' r='3'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="assets/js/tailwind-config.js"></script>
+  <script src="assets/js/images.js"></script>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/shared.js" defer></script>
+</head>
+<!-- data-page values: home about services service-details chambers blog blog-details contact faqs appointment sign-in testimonials 404 terms privacy -->
+<body data-page="404">
+  <div id="app-header"></div>
+
+  <main id="main">
+    <section data-ui="section section-ink" data-tilt-zone class="flex min-h-[calc(100vh-80px)] items-center !py-12">
+      <div data-ui="container" class="w-full text-center">
+        <div data-reveal="zoom" aria-hidden="true" class="pb-8">
+          <div data-tilt="14" data-base="rotateX(8deg)" class="mx-auto flex w-fit items-center justify-center gap-2 motion-safe:animate-sway sm:gap-6">
+            <div data-z="60"><span class="block font-heading font-bold leading-none text-white [text-shadow:1px_1px_0_#2D47B5,2px_2px_0_#2D47B5,3px_3px_0_#2D47B5,4px_4px_0_#2D47B5,5px_5px_0_#2D47B5,6px_6px_0_#2D47B5,7px_7px_0_#2D47B5,8px_8px_0_#2D47B5,9px_9px_0_#223A92,10px_10px_0_#223A92,11px_11px_0_#223A92,12px_12px_0_#223A92,20px_26px_30px_rgba(0,0,0,0.5)] text-[26vw] sm:text-[14rem]">4</span></div>
+            <div data-z="100" id="eye-404" class="shrink-0"></div>
+            <div data-z="60"><span class="block font-heading font-bold leading-none text-white [text-shadow:1px_1px_0_#2D47B5,2px_2px_0_#2D47B5,3px_3px_0_#2D47B5,4px_4px_0_#2D47B5,5px_5px_0_#2D47B5,6px_6px_0_#2D47B5,7px_7px_0_#2D47B5,8px_8px_0_#2D47B5,9px_9px_0_#223A92,10px_10px_0_#223A92,11px_11px_0_#223A92,12px_12px_0_#223A92,20px_26px_30px_rgba(0,0,0,0.5)] text-[26vw] sm:text-[14rem]">4</span></div>
+          </div>
+        </div>
+        <h1 data-ui="h1" data-reveal class="mt-6">This page is <span data-ui="accent">out of sight</span></h1>
+        <p data-ui="lead" data-reveal data-delay="100" class="mx-auto mt-4 max-w-xl">The link may be old or mistyped. Your eyes are fine, so let us help you find the right page.</p>
+        <div data-reveal data-delay="200" class="mt-8 flex flex-wrap justify-center gap-4">
+          <a href="index.html" data-ui="btn-light"><span data-icon="home" class="h-5 w-5"></span> Back to Home</a>
+          <a href="appointment.html" data-ui="btn-outline">Book Appointment</a>
+        </div>
+        <ul data-reveal data-delay="300" class="mt-8 flex flex-wrap justify-center gap-3">
+          <li><a href="services.html" data-ui="chip" class="inline-flex min-h-[44px] items-center">Services</a></li>
+          <li><a href="chambers.html" data-ui="chip" class="inline-flex min-h-[44px] items-center">Chambers</a></li>
+          <li><a href="contact.html" data-ui="chip" class="inline-flex min-h-[44px] items-center">Contact</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <div id="app-footer"></div>
+
+  <script src="assets/js/pages/404.js" defer></script>
+</body>
+</html>

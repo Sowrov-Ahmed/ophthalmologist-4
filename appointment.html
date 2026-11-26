@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Book an Appointment | Dr. Arif Mahmud, Ophthalmologist</title>
+  <meta name="description" content="Book a consultation with Dr. Arif Mahmud at Gulshan, Agrabad or Zindabazar in four simple steps.">
+  <meta name="theme-color" content="#3A5CE0">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%233A5CE0' stroke-width='2' stroke-linecap='round'%3E%3Cpath d='M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12Z'/%3E%3Ccircle cx='12' cy='12' r='3'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="assets/js/tailwind-config.js"></script>
+  <script src="assets/js/images.js"></script>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/shared.js" defer></script>
+</head>
+<!-- data-page values: home about services service-details chambers blog blog-details contact faqs appointment sign-in testimonials 404 terms privacy -->
+<body data-page="appointment">
+  <div id="app-header"></div>
+
+  <main id="main">
+    <section data-ui="page-hero" data-banner="banner-alt" class="!pb-16 sm:!pb-20">
+      <div data-ui="container">
+        <div class="max-w-2xl lg:max-w-[52%]">
+          <span data-ui="eyebrow" data-reveal>Appointment</span>
+          <h1 data-ui="h1" data-reveal class="mt-5">Book your visit in <span data-ui="accent">four steps</span></h1>
+          <p data-ui="lead" data-reveal class="mt-5">Choose a chamber, pick a time and confirm. Your slot is held for you at the chamber.</p>
+        </div>
+      </div>
+        <div aria-hidden="true" class="pointer-events-none absolute inset-y-0 right-0 z-10 hidden w-[46%] items-center justify-center lg:flex">
+          <div data-tilt="10" data-base="rotateY(-18deg) rotateX(6deg)" class="relative aspect-[4/3] w-[80%]">
+            <div class="absolute inset-0 translate-x-6 translate-y-6 rounded-2xl bg-brand-800" data-z="-60"></div>
+            <div class="absolute inset-0 translate-x-3 translate-y-3 rounded-2xl bg-brand-600" data-z="-30"></div>
+            <div data-img="banner-alt" data-eager class="absolute inset-0 rounded-2xl border-4 border-white shadow-slab-dark"></div>
+          </div>
+        </div>
+    </section>
+
+    <section data-ui="section section-mist" class="!pt-12 sm:!pt-16">
+      <div data-ui="container">
+        <div class="grid items-start gap-8 lg:grid-cols-12">
+          <div class="lg:col-span-8">
+            <ol id="ap-stepper" aria-label="Booking progress" class="mb-6 grid grid-cols-4 gap-2 sm:gap-4"></ol>
+            <div id="ap-stage" class="[perspective:1400px]">
+              <div id="ap-wizard" data-ui="slab" class="p-5 transition duration-300 sm:p-8 [transform-style:preserve-3d]"></div>
+            </div>
+            <div id="ap-success" data-ui="slab" class="hidden p-6 text-center sm:p-10" aria-live="polite"></div>
+          </div>
+          <aside class="lg:sticky lg:top-28 lg:col-span-4" aria-label="Booking summary">
+            <div data-reveal="right" class="dk overflow-hidden rounded-2xl bg-ink text-slate-300 shadow-slab-dark">
+              <div class="relative p-5 pb-0">
+                <div data-img="doctor-tablet" class="aspect-[16/10] w-full rounded-xl"></div>
+                <span class="absolute bottom-3 left-8 rounded-md bg-ink px-3 py-1 font-heading text-xs font-bold text-white">Dr. Arif Mahmud</span>
+              </div>
+              <div class="relative my-5 border-t-2 border-dashed border-brand-600">
+                <span aria-hidden="true" class="absolute -left-3 -top-3 h-6 w-6 rounded-full bg-mist"></span>
+                <span aria-hidden="true" class="absolute -right-3 -top-3 h-6 w-6 rounded-full bg-mist"></span>
+              </div>
+              <div class="px-5 pb-6">
+                <p class="font-heading text-xs font-bold uppercase tracking-widest text-brand-200">Boarding pass</p>
+                <dl id="ap-pass" class="mt-4 space-y-3 text-sm"></dl>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="app-footer"></div>
+
+  <script src="assets/js/pages/appointment.js" defer></script>
+</body>
+</html>
